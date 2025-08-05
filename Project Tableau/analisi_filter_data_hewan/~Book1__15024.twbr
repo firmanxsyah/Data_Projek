@@ -1,0 +1,3501 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <_.fcp.IndividualControlFormatting.true...IndividualControlFormatting />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <ParameterDefaultValues />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='dataset_animal_0' inline='true' name='federated.18b5cg61radk3q1dbgw941qhmt7n' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dataset_animal_0' name='textscan.03m7mqa1uy7urj0ziojeo04lyl22'>
+            <connection class='textscan' directory='D:/STUDY/PROJECK ANALIS/animal_charity_donation_records' filename='dataset_animal_0.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.03m7mqa1uy7urj0ziojeo04lyl22' name='dataset_animal_0.csv' table='[dataset_animal_0#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='id_ID' separator=';'>
+            <column datatype='string' name='donor_id' ordinal='0' />
+            <column datatype='integer' name='umur' ordinal='1' />
+            <column datatype='string' name='jenis_kelamin' ordinal='2' />
+            <column datatype='string' name='nama' ordinal='3' />
+            <column datatype='string' name='email' ordinal='4' />
+            <column datatype='string' name='negara' ordinal='5' />
+            <column datatype='string' name='tipe_donasi' ordinal='6' />
+            <column datatype='integer' name='uang_donasi' ordinal='7' />
+            <column datatype='date' name='tanggal_donasi' ordinal='8' />
+            <column datatype='string' name='metode_pembayaran' ordinal='9' />
+            <column datatype='boolean' name='newsletter_opt_in' ordinal='10' />
+            <column datatype='string' name='saluran_rujukan' ordinal='11' />
+            <column datatype='string' name='sektor' ordinal='12' />
+            <column datatype='string' name='kampanye' ordinal='13' />
+            <column datatype='string' name='kelompok usia' ordinal='14' />
+            <column datatype='string' name='quartil_2024' ordinal='15' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;binary&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;Rp&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;;&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;id_ID&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>donor_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[donor_id]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>donor_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>umur</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[umur]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>umur</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>jenis_kelamin</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[jenis_kelamin]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>jenis_kelamin</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nama</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[nama]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>nama</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>email</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[email]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>email</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>negara</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[negara]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>negara</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tipe_donasi</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[tipe_donasi]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>tipe_donasi</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>uang_donasi</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[uang_donasi]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>uang_donasi</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tanggal_donasi</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[tanggal_donasi]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>tanggal_donasi</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>metode_pembayaran</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[metode_pembayaran]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>metode_pembayaran</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>newsletter_opt_in</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[newsletter_opt_in]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>newsletter_opt_in</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>saluran_rujukan</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[saluran_rujukan]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>saluran_rujukan</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sektor</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sektor]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>sektor</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>kampanye</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[kampanye]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>kampanye</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>kelompok usia</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[kelompok usia]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>kelompok usia</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>quartil_2024</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[quartil_2024]</local-name>
+            <parent-name>[dataset_animal_0.csv]</parent-name>
+            <remote-alias>quartil_2024</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]&quot;' value='Total Transaksi' />
+          <alias key='&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]&quot;' value='Total Donatur' />
+          <alias key='&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]&quot;' value='Uang Donasi' />
+        </aliases>
+      </column>
+      <column caption='Calculation111' datatype='integer' name='[Calculation_1022598627503628297]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{ MAX({ FIXED [metode_pembayaran] : SUM([uang_donasi]) }) }' />
+      </column>
+      <column caption='uang_donasi_max_mi' datatype='boolean' name='[Calculation_1022598627619991563]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='SUM([uang_donasi]) = MIN({FIXED [metode_pembayaran] : SUM([uang_donasi])})&#13;&#10;OR&#13;&#10;SUM([uang_donasi]) = MAX({FIXED [metode_pembayaran] : SUM([uang_donasi])})' />
+      </column>
+      <column caption='Nilai Max Total Donasi' datatype='integer' name='[Calculation_1022598627627257868]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{MAX({FIXED [metode_pembayaran] : SUM([uang_donasi])})}' />
+      </column>
+      <column caption='Nilai Min Total Donasi' datatype='integer' name='[Calculation_1022598627627552781]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{MIN({FIXED [metode_pembayaran] : SUM([uang_donasi])})}' />
+      </column>
+      <column caption='Label Max Min' datatype='integer' name='[Calculation_1022598627627765774]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF SUM([uang_donasi]) = WINDOW_MAX(SUM([uang_donasi])) OR SUM([uang_donasi]) = WINDOW_MIN(SUM([uang_donasi]))&#13;&#10;THEN SUM([uang_donasi])&#13;&#10;END'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='Calculation1' datatype='integer' name='[Calculation_1022598627780702227]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB])' />
+      </column>
+      <column caption='data_kuhh' datatype='string' name='[Calculation_1057220049952329730]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='CASE&#13;&#10;WHEN [umur] &lt;= 30 AND [umur] &gt; 18 THEN &apos;Dewasa Awal&apos;&#13;&#10;WHEN [umur] &lt;= 50 AND [umur] &gt; 30 THEN &apos;Dewasa Madya&apos;&#13;&#10;WHEN [umur] &lt;= 61 AND [umur] &gt; 50 THEN &apos;Lansia Awal&apos;&#13;&#10;WHEN [umur] &gt; 61 THEN &apos;Lansia&apos;&#13;&#10;ELSE &apos;Lainnya&apos;  -- &lt;--- Tambahkan nilai ini&#13;&#10;END' />
+      </column>
+      <column caption='jumlah_donor_per_metode' datatype='integer' name='[Calculation_1625236552333262857]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{ FIXED [negara], [metode_pembayaran] : COUNT([nama]) }' />
+      </column>
+      <column caption='jumlah_donor_tertinggi' datatype='integer' name='[Calculation_1625236552333451274]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{ FIXED [negara] : MAX([Calculation_1625236552333262857]) }' />
+      </column>
+      <column caption='metode_pembayaran_tertinggi' datatype='string' name='[Calculation_1625236552333881355]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Calculation_1625236552333262857] = [Calculation_1625236552333451274]&#13;&#10;THEN [metode_pembayaran]&#13;&#10;END' />
+      </column>
+      <column caption='dataset_animal_0.csv' datatype='table' name='[__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]' role='measure' type='quantitative' />
+      <column datatype='string' name='[jenis_kelamin]' role='dimension' type='nominal' />
+      <column datatype='string' name='[kelompok usia]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;Dewasa Awal&quot;' value='Umur (18-30)' />
+          <alias key='&quot;Dewasa Madya&quot;' value='Umur (31-50)' />
+          <alias key='&quot;lansia&quot;' value='Umur (62-100)' />
+          <alias key='&quot;lansia Awal&quot;' value='Umur (50-61)' />
+        </aliases>
+      </column>
+      <column caption='metode_pembayaran (copy)' datatype='string' name='[metode_pembayaran (copy)_1625236552326414340]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[metode_pembayaran]' />
+      </column>
+      <column datatype='string' name='[metode_pembayaran]' role='dimension' type='nominal' />
+      <column caption='max-globe' datatype='string' name='[nama (copy 2)_1625236552324493315]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[nama]' />
+      </column>
+      <column aggregation='CountD' caption='nama (copy)' datatype='string' default-role='measure' default-type='quantitative' name='[nama (copy)_1022598627436670983]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[nama]' />
+      </column>
+      <column aggregation='CountD' caption='jumlah_orang_uniq' datatype='string' default-role='measure' default-type='quantitative' name='[nama (copy)_1625236552323006464]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[nama]' />
+      </column>
+      <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+      <column datatype='string' name='[quartil_2024]' role='dimension' type='nominal' />
+      <column datatype='string' name='[saluran_rujukan]' role='dimension' type='nominal' />
+      <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+      <column aggregation='None' datatype='integer' name='[uang_donasi (bin)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='5' formula='[uang_donasi]' peg='0' size='401835' />
+      </column>
+      <column caption='uang_donasi (copy)' datatype='integer' name='[uang_donasi (copy)_1022598627351842817]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[uang_donasi]' />
+      </column>
+      <column datatype='integer' name='[uang_donasi]' role='measure' type='quantitative' />
+      <column caption='umur_data' datatype='string' datatype-customized='true' name='[umur (copy)_1022598627326574592]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='STR([umur])' />
+      </column>
+      <column-instance column='[__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[nama (copy)_1625236552323006464]' derivation='CountD' name='[ctd:nama (copy)_1625236552323006464:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[uang_donasi]' derivation='Sum' name='[cum:sum:uang_donasi:qk:1]' pivot='key' type='quantitative'>
+        <table-calc aggregation='Sum' ordering-field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[tmn:tanggal_donasi:ok]' ordering-type='Field' type='CumTotal' />
+      </column-instance>
+      <column-instance column='[Calculation_1625236552333881355]' derivation='Max' name='[max:Calculation_1625236552333881355:nk]' pivot='key' type='nominal' />
+      <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+      <column-instance column='[Calculation_1625236552333881355]' derivation='None' name='[none:Calculation_1625236552333881355:nk]' pivot='key' type='nominal' />
+      <column-instance column='[jenis_kelamin]' derivation='None' name='[none:jenis_kelamin:nk]' pivot='key' type='nominal' />
+      <column-instance column='[kelompok usia]' derivation='None' name='[none:kelompok usia:nk]' pivot='key' type='nominal' />
+      <column-instance column='[metode_pembayaran]' derivation='None' name='[none:metode_pembayaran:nk]' pivot='key' type='nominal' />
+      <column-instance column='[negara]' derivation='None' name='[none:negara:nk]' pivot='key' type='nominal' />
+      <column-instance column='[quartil_2024]' derivation='None' name='[none:quartil_2024:nk]' pivot='key' type='nominal' />
+      <column-instance column='[saluran_rujukan]' derivation='None' name='[none:saluran_rujukan:nk]' pivot='key' type='nominal' />
+      <column-instance column='[uang_donasi]' derivation='Sum' name='[rank:sum:uang_donasi:qk:1]' pivot='key' type='quantitative'>
+        <table-calc ordering-field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[negara]' ordering-type='Field' rank-options='Unique,Descending' type='Rank' />
+      </column-instance>
+      <column-instance column='[uang_donasi (copy)_1022598627351842817]' derivation='Sum' name='[sum:uang_donasi (copy)_1022598627351842817:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[uang_donasi]' derivation='Sum' name='[sum:uang_donasi:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[tanggal_donasi]' derivation='Month-Trunc' name='[tmn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+      <column-instance column='[tanggal_donasi]' derivation='Quarter-Trunc' name='[tqr:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+      <column-instance column='[tanggal_donasi]' derivation='Year-Trunc' name='[tyr:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+      <group caption='Action (jenis_kelamin)' hidden='true' name='[Action (jenis_kelamin)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[jenis_kelamin]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (kelompok usia)' hidden='true' name='[Action (kelompok usia)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[kelompok usia]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (kelompok usia,saluran_rujukan)' hidden='true' name='[Action (kelompok usia,saluran_rujukan)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[kelompok usia]' />
+          <groupfilter function='level-members' level='[saluran_rujukan]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (metode_pembayaran,MONTH(tanggal_donasi))' hidden='true' name='[Action (metode_pembayaran,MONTH(tanggal_donasi))]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[metode_pembayaran]' />
+          <groupfilter function='level-members' level='[mn:tanggal_donasi:ok]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (metode_pembayaran_tertinggi,negara)' hidden='true' name='[Action (metode_pembayaran_tertinggi,negara)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Calculation_1625236552333881355]' />
+          <groupfilter function='level-members' level='[negara]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (negara)' hidden='true' name='[Action (negara)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[negara]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (quartil_2024)' hidden='true' name='[Action (quartil_2024)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[quartil_2024]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/FIRMAN~1/AppData/Local/Temp/TableauTemp/#TableauTemp_1qa0ads1ajmah41brmqw61nl9188.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/31/2025 10:40:38 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>donor_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[donor_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>donor_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5011</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>umur</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[umur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>umur</remote-alias>
+              <ordinal>1</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>jenis_kelamin</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[jenis_kelamin]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>jenis_kelamin</remote-alias>
+              <ordinal>2</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>nama</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[nama]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>nama</remote-alias>
+              <ordinal>3</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4198</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>email</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[email]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>email</remote-alias>
+              <ordinal>4</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5011</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>negara</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[negara]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>negara</remote-alias>
+              <ordinal>5</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tipe_donasi</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[tipe_donasi]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tipe_donasi</remote-alias>
+              <ordinal>6</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>uang_donasi</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[uang_donasi]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>uang_donasi</remote-alias>
+              <ordinal>7</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>265</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tanggal_donasi</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[tanggal_donasi]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tanggal_donasi</remote-alias>
+              <ordinal>8</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>412</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>metode_pembayaran</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[metode_pembayaran]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>metode_pembayaran</remote-alias>
+              <ordinal>9</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>newsletter_opt_in</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[newsletter_opt_in]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>newsletter_opt_in</remote-alias>
+              <ordinal>10</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>saluran_rujukan</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[saluran_rujukan]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>saluran_rujukan</remote-alias>
+              <ordinal>11</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sektor</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[sektor]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sektor</remote-alias>
+              <ordinal>12</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>kampanye</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[kampanye]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>kampanye</remote-alias>
+              <ordinal>13</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>kelompok usia</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[kelompok usia]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>kelompok usia</remote-alias>
+              <ordinal>14</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>quartil_2024</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[quartil_2024]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>quartil_2024</remote-alias>
+              <ordinal>15</ordinal>
+              <family>dataset_animal_0.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' rowDisplayCount='100' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Calculation_1625236552333881355:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Paypal&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Bank Transfer&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Credit Card&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Cheque&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[tmn:tanggal_donasi:ok]' type='palette'>
+            <map to='#499894'>
+              <bucket>#2024-09-01 00:00:00#</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>#2024-01-01 00:00:00#</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>#2024-05-01 00:00:00#</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>#2024-10-01 00:00:00#</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>#2024-06-01 00:00:00#</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>#2024-02-01 00:00:00#</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>#2024-07-01 00:00:00#</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>#2024-11-01 00:00:00#</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>#2024-08-01 00:00:00#</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>#2024-03-01 00:00:00#</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>#2024-12-01 00:00:00#</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>#2024-04-01 00:00:00#</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[tyr:tanggal_donasi:ok]' type='palette'>
+            <map to='#499894'>
+              <bucket>#2024-09-01 00:00:00#</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>#2024-01-01 00:00:00#</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>#2024-05-01 00:00:00#</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>#2024-10-01 00:00:00#</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>#2024-06-01 00:00:00#</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>#2024-02-01 00:00:00#</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>#2024-07-01 00:00:00#</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>#2024-11-01 00:00:00#</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>#2024-08-01 00:00:00#</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>#2024-03-01 00:00:00#</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>#2024-12-01 00:00:00#</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>#2024-04-01 00:00:00#</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[tqr:tanggal_donasi:ok]' type='palette'>
+            <map to='#499894'>
+              <bucket>#2024-04-01 00:00:00#</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>#2024-09-01 00:00:00#</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>#2024-01-01 00:00:00#</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>#2024-05-01 00:00:00#</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>#2024-06-01 00:00:00#</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>#2024-02-01 00:00:00#</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>#2024-10-01 00:00:00#</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>#2024-11-01 00:00:00#</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>#2024-08-01 00:00:00#</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>#2024-03-01 00:00:00#</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>#2024-12-01 00:00:00#</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>#2024-07-01 00:00:00#</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:negara:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;New Zealand&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Australia&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;France&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;South Africa&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Germany&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Brazil&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;India&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;UK&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Netherlands&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Canada&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;USA&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Finland&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[max:Calculation_1625236552333881355:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Paypal&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Bank Transfer&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Credit Card&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Cheque&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[rank:sum:uang_donasi:qk:1]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[cum:sum:uang_donasi:qk:1]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:metode_pembayaran:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Paypal&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Bank Transfer&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Credit Card&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Cheque&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:kelompok usia:nk]' type='palette'>
+            <map to='#116985'>
+              <bucket>&quot;lansia Awal&quot;</bucket>
+            </map>
+            <map to='#27aab0'>
+              <bucket>&quot;lansia&quot;</bucket>
+            </map>
+            <map to='#51d2bb'>
+              <bucket>&quot;Dewasa Madya&quot;</bucket>
+            </map>
+            <map to='#94e7a8'>
+              <bucket>&quot;Dewasa Awal&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:metode_pembayaran:nk]&#10;[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <multibucket>
+                <bucket>&quot;Paypal&quot;</bucket>
+                <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi (copy)_1022598627351842817:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#59a14f'>
+              <multibucket>
+                <bucket>&quot;Bank Transfer&quot;</bucket>
+                <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi (copy)_1022598627351842817:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#e15759'>
+              <multibucket>
+                <bucket>&quot;Credit Card&quot;</bucket>
+                <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi (copy)_1022598627351842817:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#f28e2b'>
+              <multibucket>
+                <bucket>&quot;Cheque&quot;</bucket>
+                <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi (copy)_1022598627351842817:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:saluran_rujukan:nk]' type='palette'>
+            <map to='#4e7fac'>
+              <bucket>&quot;Social Media&quot;</bucket>
+            </map>
+            <map to='#6eb663'>
+              <bucket>&quot;Website&quot;</bucket>
+            </map>
+            <map to='#89b8da'>
+              <bucket>&quot;Local event&quot;</bucket>
+            </map>
+            <map to='#f0774a'>
+              <bucket>&quot;Word of mouth&quot;</bucket>
+            </map>
+            <map to='#f4d166'>
+              <bucket>&quot;Online advertising&quot;</bucket>
+            </map>
+            <map to='#fcbe75'>
+              <bucket>&quot;Newsletter&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:quartil_2024:nk]' type='palette'>
+            <map to='#9e3d22'>
+              <bucket>&quot;2024Q4&quot;</bucket>
+            </map>
+            <map to='#db5e20'>
+              <bucket>&quot;2024Q3&quot;</bucket>
+            </map>
+            <map to='#f49234'>
+              <bucket>&quot;2024Q2&quot;</bucket>
+            </map>
+            <map to='#ffc685'>
+              <bucket>&quot;2024Q1&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[mn:tanggal_donasi:ok]' type='palette'>
+            <map to='#c14f22'>
+              <bucket>12</bucket>
+            </map>
+            <map to='#ca5422'>
+              <bucket>11</bucket>
+            </map>
+            <map to='#d25921'>
+              <bucket>10</bucket>
+            </map>
+            <map to='#db5e20'>
+              <bucket>9</bucket>
+            </map>
+            <map to='#e36420'>
+              <bucket>8</bucket>
+            </map>
+            <map to='#e96b20'>
+              <bucket>7</bucket>
+            </map>
+            <map to='#ee7422'>
+              <bucket>6</bucket>
+            </map>
+            <map to='#f07e27'>
+              <bucket>5</bucket>
+            </map>
+            <map to='#f2882d'>
+              <bucket>4</bucket>
+            </map>
+            <map to='#f49234'>
+              <bucket>3</bucket>
+            </map>
+            <map to='#f59c3c'>
+              <bucket>2</bucket>
+            </map>
+            <map to='#f5a645'>
+              <bucket>1</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:jenis_kelamin:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Lainnya&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Wanita&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Pria&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Indonesia&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order='descending' field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='umur' />
+        <field-sort-custom-order field='uang_donasi' />
+        <field-sort-custom-order field='tipe_donasi' />
+        <field-sort-custom-order field='tanggal_donasi' />
+        <field-sort-custom-order field='sektor' />
+        <field-sort-custom-order field='saluran_rujukan' />
+        <field-sort-custom-order field='quartil_2024' />
+        <field-sort-custom-order field='newsletter_opt_in' />
+        <field-sort-custom-order field='negara' />
+        <field-sort-custom-order field='nama' />
+        <field-sort-custom-order field='metode_pembayaran' />
+        <field-sort-custom-order field='kelompok usia' />
+        <field-sort-custom-order field='kampanye' />
+        <field-sort-custom-order field='jenis_kelamin' />
+        <field-sort-custom-order field='email' />
+        <field-sort-custom-order field='donor_id' />
+        <field-sort-custom-order field='umur (copy)_1022598627326574592' />
+        <field-sort-custom-order field='uang_donasi (copy)_1022598627351842817' />
+        <field-sort-custom-order field='uang_donasi (bin)' />
+        <field-sort-custom-order field='nama (copy)_1022598627436670983' />
+        <field-sort-custom-order field='metode_pembayaran (copy)_1625236552326414340' />
+        <field-sort-custom-order field='Multiple Values' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='nama (copy 2)_1625236552324493315' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='nama (copy)_1625236552323006464' />
+        <field-sort-custom-order field='Geometry (generated)' />
+      </field-sort-info>
+      <object-graph>
+        <objects>
+          <object caption='dataset_animal_0.csv' id='dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB'>
+            <properties context=''>
+              <relation connection='textscan.03m7mqa1uy7urj0ziojeo04lyl22' name='dataset_animal_0.csv' table='[dataset_animal_0#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='id_ID' separator=';'>
+                  <column datatype='string' name='donor_id' ordinal='0' />
+                  <column datatype='integer' name='umur' ordinal='1' />
+                  <column datatype='string' name='jenis_kelamin' ordinal='2' />
+                  <column datatype='string' name='nama' ordinal='3' />
+                  <column datatype='string' name='email' ordinal='4' />
+                  <column datatype='string' name='negara' ordinal='5' />
+                  <column datatype='string' name='tipe_donasi' ordinal='6' />
+                  <column datatype='integer' name='uang_donasi' ordinal='7' />
+                  <column datatype='date' name='tanggal_donasi' ordinal='8' />
+                  <column datatype='string' name='metode_pembayaran' ordinal='9' />
+                  <column datatype='boolean' name='newsletter_opt_in' ordinal='10' />
+                  <column datatype='string' name='saluran_rujukan' ordinal='11' />
+                  <column datatype='string' name='sektor' ordinal='12' />
+                  <column datatype='string' name='kampanye' ordinal='13' />
+                  <column datatype='string' name='kelompok usia' ordinal='14' />
+                  <column datatype='string' name='quartil_2024' ordinal='15' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column alias='Umur (18-30)' caption='data_filter' datatype='string' name='[Parameter 1]' param-domain-type='list' role='measure' source-field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[kelompok usia]' type='nominal' value='&quot;Dewasa Awal&quot;'>
+        <calculation class='tableau' formula='&quot;Dewasa Awal&quot;' />
+        <aliases>
+          <alias key='&quot;Dewasa Awal&quot;' value='Umur (18-30)' />
+          <alias key='&quot;Dewasa Madya&quot;' value='Umur (31-50)' />
+          <alias key='&quot;lansia&quot;' value='umur (62-100)' />
+          <alias key='&quot;lansia Awal&quot;' value='Umur (50-61)' />
+        </aliases>
+      </column>
+      <column alias='Umur (18-30)' caption='parameter_data' datatype='string' name='[Parameter 2]' param-domain-type='list' role='measure' source-field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[kelompok usia]' type='nominal' value='&quot;Dewasa Awal&quot;'>
+        <calculation class='tableau' formula='&quot;Dewasa Awal&quot;' />
+        <aliases>
+          <alias key='&quot;Dewasa Awal&quot;' value='Umur (18-30)' />
+          <alias key='&quot;Dewasa Madya&quot;' value='Umur (31-50)' />
+          <alias key='&quot;lansia&quot;' value='umur (62-100)' />
+          <alias key='&quot;lansia Awal&quot;' value='Umur (50-61)' />
+        </aliases>
+      </column>
+    </datasource>
+    <datasource inline='true' name='Clipboard_20250801T002747' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Clipboard_20250801T002747' name='Clipboard_20250801T002747leaf'>
+            <connection class='textscan' directory='C:/Users/FIRMAN~1/AppData/Local/Temp/TableauTemp/0tmgl8v12m4d0d1glj8kw0nmqriz' filename='Clipboard_20250801T002747.txt' temporary='yes' />
+          </named-connection>
+        </named-connections>
+        <relation connection='Clipboard_20250801T002747leaf' name='Clipboard_20250801T002747#txt' table='[Clipboard_20250801T002747#txt]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='id_ID' separator=' '>
+            <column datatype='string' name='Catatan' ordinal='0' />
+            <column datatype='string' name='donasi' ordinal='1' />
+            <column datatype='string' name='amal' ordinal='2' />
+            <column datatype='string' name='hewan' ordinal='3' />
+            <column datatype='string' name='tahun' ordinal='4' />
+            <column datatype='string' name='2024' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Clipboard_20250801T002747#txt]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;binary&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;Rp&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot; &quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;id_ID&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Catatan</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Catatan]</local-name>
+            <parent-name>[Clipboard_20250801T002747#txt]</parent-name>
+            <remote-alias>Catatan</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Clipboard_20250801T002747]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>donasi</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[donasi]</local-name>
+            <parent-name>[Clipboard_20250801T002747#txt]</parent-name>
+            <remote-alias>donasi</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Clipboard_20250801T002747]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amal</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[amal]</local-name>
+            <parent-name>[Clipboard_20250801T002747#txt]</parent-name>
+            <remote-alias>amal</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Clipboard_20250801T002747]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hewan</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hewan]</local-name>
+            <parent-name>[Clipboard_20250801T002747#txt]</parent-name>
+            <remote-alias>hewan</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Clipboard_20250801T002747]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tahun</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[tahun]</local-name>
+            <parent-name>[Clipboard_20250801T002747#txt]</parent-name>
+            <remote-alias>tahun</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Clipboard_20250801T002747]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2024</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[2024]</local-name>
+            <parent-name>[Clipboard_20250801T002747#txt]</parent-name>
+            <remote-alias>2024</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[Clipboard_20250801T002747]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Clipboard_20250801T002747' datatype='table' name='[__tableau_internal_object_id__].[Clipboard_20250801T002747]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/FIRMAN~1/AppData/Local/Temp/TableauTemp/#TableauTemp_02ntg630we9saj1h1fe1y1kqc1wa.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/31/2025 05:27:47 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Catatan</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Catatan]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Catatan</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Clipboard_20250801T002747#txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>0</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>donasi</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[donasi]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>donasi</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Clipboard_20250801T002747#txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>0</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>amal</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[amal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>amal</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Clipboard_20250801T002747#txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>0</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>hewan</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[hewan]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hewan</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Clipboard_20250801T002747#txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>0</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tahun</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[tahun]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tahun</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Clipboard_20250801T002747#txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>0</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>2024</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[2024]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>2024</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Clipboard_20250801T002747#txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>0</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Indonesia&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Clipboard_20250801T002747' id='Clipboard_20250801T002747'>
+            <properties context=''>
+              <relation connection='Clipboard_20250801T002747leaf' name='Clipboard_20250801T002747#txt' table='[Clipboard_20250801T002747#txt]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='id_ID' separator=' '>
+                  <column datatype='string' name='Catatan' ordinal='0' />
+                  <column datatype='string' name='donasi' ordinal='1' />
+                  <column datatype='string' name='amal' ordinal='2' />
+                  <column datatype='string' name='hewan' ordinal='3' />
+                  <column datatype='string' name='tahun' ordinal='4' />
+                  <column datatype='string' name='2024' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <action caption='FILTER NEGARA' name='[Action1_76E0EB1435DA4776BFFA4171EFB0EE26]'>
+      <activation type='on-select' />
+      <source type='sheet' worksheet='donasa_pernegara' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 1 (generated)' name='[Action2_807CCAD1604F45CDA6A3DE27F698FBC4]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='pie chart umur' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 3 (generated)' name='[Action4_E79B9621F7D643E6A38B0F214B5CC3E6]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='strtegi rujukan' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 4 (generated)' name='[Action5_BA7154BD698240DA99BA07C2FD9E97FC]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='nilai_text' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 5 (generated)' name='[Action6_5F5240C646EE4AE4BCEBB5D8C919C2F4]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 2' type='sheet' worksheet='peta_metode' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 2' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action6_62303A6BE47C4B2AAEEF1AF8374DE2B5]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='pie jenis kelamin' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 6 (generated)' name='[Action7_19A5EB3FE7A84BD6B342421C60045107]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 2' type='sheet' worksheet='quartal' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 2' />
+      </command>
+    </action>
+    <action caption='Filter 7 (generated)' name='[Action8_24B7A30114984B07833732D0AFB99B19]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 2' type='sheet' worksheet='metode_pembayaran_grafik' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 2' />
+      </command>
+    </action>
+    <action caption='Filter 8 (generated)' name='[Action9_A540DC0AFD404E6BA9351E4E1E7CF497]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 2' type='sheet' worksheet='donasa_pernegara' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 2' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Sheet 12'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column-instance column='[__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' pivot='key' type='quantitative' />
+            <column caption='dataset_animal_0.csv' datatype='table' name='[__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]' role='measure' type='quantitative' />
+            <column datatype='string' name='[metode_pembayaran]' role='dimension' type='nominal' />
+            <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column datatype='string' name='[quartil_2024]' role='dimension' type='nominal' />
+            <column-instance column='[uang_donasi]' derivation='Sum' name='[sum:uang_donasi:qk]' pivot='key' type='quantitative' />
+            <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[uang_donasi]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]&quot;</bucket>
+              <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action8_24B7A30114984B07833732D0AFB99B19]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[metode_pembayaran]' />
+              <groupfilter function='level-members' level='[mn:tanggal_donasi:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='level-members' level='[negara]' user:ui-action-filter='[Action9_A540DC0AFD404E6BA9351E4E1E7CF497]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]'>
+            <groupfilter function='member' level='[quartil_2024]' member='&quot;2024Q1&quot;' user:ui-action-filter='[Action7_19A5EB3FE7A84BD6B342421C60045107]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' value='40' />
+            <format attr='color' data-class='subtotal' value='#f28e2b' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-size' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' value='12' />
+            <format attr='font-family' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' value='Segoe UI' />
+            <format attr='color' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' value='#898989' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='12' />
+            <format attr='font-family' value='Segoe UI' />
+            <format attr='color' value='#1b1b1b' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{B6707940-B878-4571-BD2F-57B6DF97B9E7}' />
+    </worksheet>
+    <worksheet name='donasa_pernegara'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#555555' fontname='Segoe UI' fontsize='10'>Total Donasi per Negara</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column datatype='string' name='[metode_pembayaran]' role='dimension' type='nominal' />
+            <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[negara]' derivation='None' name='[none:negara:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[quartil_2024]' role='dimension' type='nominal' />
+            <column-instance column='[uang_donasi]' derivation='Sum' name='[sum:uang_donasi:qk]' pivot='key' type='quantitative' />
+            <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[uang_donasi]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action8_24B7A30114984B07833732D0AFB99B19]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[metode_pembayaran]' />
+              <groupfilter function='level-members' level='[mn:tanggal_donasi:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]'>
+            <groupfilter function='member' level='[quartil_2024]' member='&quot;2024Q1&quot;' user:ui-action-filter='[Action7_19A5EB3FE7A84BD6B342421C60045107]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]'>
+            <groupfilter function='level-members' level='[none:negara:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]' direction='DESC' using='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' />
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' scope='rows' value='' />
+            <format attr='display' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' scope='rows' value='true' />
+            <format attr='tick-color' scope='cols' value='#f5f5f5' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='c&quot;RP&quot;#,##0;-&quot;RP&quot;#,##0' />
+            <format attr='font-family' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='Segoe UI' />
+            <format attr='font-size' data-class='subtotal' value='8' />
+            <format attr='color' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='#666666' />
+            <format attr='font-size' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='8' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]' value='false' />
+            <format attr='text-orientation' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]' value='0' />
+            <format attr='font-size' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='8' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='line-visibility' id='refline0' value='on' />
+            <format attr='line-pattern-only' id='refline0' value='dashed' />
+            <format attr='stroke-color' id='refline0' value='#f28e2b4b' />
+          </style-rule>
+          <style-rule element='legend'>
+            <format attr='font-size' value='8' />
+          </style-rule>
+          <style-rule element='legend-title'>
+            <format attr='font-size' value='8' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]' />
+              <lod column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' />
+            </encodings>
+            <reference-line axis-column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' enable-instant-analytics='true' formula='max' id='refline0' label-type='value' scope='per-table' value-column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]</rows>
+        <cols>[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]</cols>
+      </table>
+      <simple-id uuid='{AE10C622-3762-4953-BB07-D0A8A1263E3E}' />
+    </worksheet>
+    <worksheet name='donasi_max_min bulan'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#1b1b1b' fontname='Segoe UI'>Total Donasi Max dan Min Pertahun 2024</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[uang_donasi]' derivation='Sum' name='[sum:uang_donasi:qk]' pivot='key' type='quantitative' />
+            <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[uang_donasi]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' scope='rows' value='' />
+            <format attr='width' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='77' />
+            <encoding attr='space' class='1' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+            <format attr='display' class='1' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='c&quot;Rp&quot;#,##0;-&quot;Rp&quot;#,##0' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' scope='cols' value='#000000' />
+            <format attr='font-size' scope='cols' value='9' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='alternate-text' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='' />
+            <format attr='display-alternate-text' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='false' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-color' value='#4e79a7' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='stroke-size' id='refline0' value='2' />
+            <format attr='stroke-color' id='refline1' value='#f28e2b4b' />
+            <format attr='fill-above' id='refline2' value='#00000000' />
+            <format attr='fill-below' id='refline2' value='#00000000' />
+            <format attr='line-visibility' id='refline2' value='on' />
+            <format attr='line-pattern-only' id='refline2' value='dashed' />
+            <format attr='stroke-color' id='refline2' value='#4998944b' />
+            <format attr='font-style' id='refline2' value='normal' />
+            <format attr='background-color' id='refline2' value='#ffffff79' />
+            <format attr='color' id='refline0' value='#1b1b1b' />
+            <format attr='color' id='refline1' value='#1b1b1b' />
+            <format attr='font-weight' id='refline2' value='normal' />
+            <format attr='fill-above' id='refline0' value='#e8edda' />
+            <format attr='stroke-color' id='refline0' value='#59a14f' />
+            <format attr='fill-above' id='refline1' value='#00000000' />
+            <format attr='fill-below' id='refline1' value='#f9e9e0' />
+            <format attr='text-format' id='refline0' value='c&quot;MAX Rp&quot;#,##0;-&quot;MAX Rp&quot;#,##0' />
+            <format attr='text-format' id='refline1' value='c&quot;MIN Rp&quot;#,##0;-&quot;MIN Rp&quot;#,##0' />
+            <format attr='color' id='refline2' value='#1b1b1b' />
+            <format attr='text-format' id='refline2' value='c&quot;Rata-Rata Rp&quot;#,##0;-&quot;Rata-Rata Rp&quot;#,##0' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-color' value='#499894' />
+            <format attr='background-color' value='#e6ecf0' />
+            <format attr='border-width' value='1' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <reference-line axis-column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' enable-instant-analytics='true' formula='max' id='refline0' label-type='value' scope='per-table' value-column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' z-order='1' />
+            <reference-line axis-column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' enable-instant-analytics='true' formula='min' id='refline1' label-type='value' scope='per-table' value-column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' z-order='2' />
+            <reference-line axis-column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' enable-instant-analytics='true' formula='average' id='refline2' label-type='value' probability='95' scope='per-table' value-column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' z-order='3' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#a0cbe8' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' y-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='size' value='0.36182320117950439' />
+                <format attr='mark-color' value='#4e79a7' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk] + [federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk])</rows>
+        <cols>[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:ok]</cols>
+      </table>
+      <simple-id uuid='{42DE897B-3E5A-443D-A353-78A841CD50CE}' />
+    </worksheet>
+    <worksheet name='metode_pembayaran_grafik'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Segoe UI' fontsize='9'>Rekap Donasi per Metode Pembayaran: Puncak dan Terendah</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column caption='Label Max Min' datatype='integer' name='[Calculation_1022598627627765774]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF SUM([uang_donasi]) = WINDOW_MAX(SUM([uang_donasi])) OR SUM([uang_donasi]) = WINDOW_MIN(SUM([uang_donasi]))&#13;&#10;THEN SUM([uang_donasi])&#13;&#10;END'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column caption='jumlah_donor_per_metode' datatype='integer' name='[Calculation_1625236552333262857]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{ FIXED [negara], [metode_pembayaran] : COUNT([nama]) }' />
+            </column>
+            <column caption='jumlah_donor_tertinggi' datatype='integer' name='[Calculation_1625236552333451274]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{ FIXED [negara] : MAX([Calculation_1625236552333262857]) }' />
+            </column>
+            <column caption='metode_pembayaran_tertinggi' datatype='string' name='[Calculation_1625236552333881355]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1625236552333262857] = [Calculation_1625236552333451274]&#13;&#10;THEN [metode_pembayaran]&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[metode_pembayaran]' role='dimension' type='nominal' />
+            <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[nama]' role='dimension' type='nominal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[metode_pembayaran]' derivation='None' name='[none:metode_pembayaran:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[quartil_2024]' role='dimension' type='nominal' />
+            <column-instance column='[uang_donasi (copy)_1022598627351842817]' derivation='Sum' name='[sum:uang_donasi (copy)_1022598627351842817:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[uang_donasi]' derivation='Sum' name='[sum:uang_donasi:qk]' pivot='key' type='quantitative' />
+            <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+            <column caption='uang_donasi (copy)' datatype='integer' name='[uang_donasi (copy)_1022598627351842817]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[uang_donasi]' />
+            </column>
+            <column datatype='integer' name='[uang_donasi]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1022598627627765774]' derivation='User' name='[usr:Calculation_1022598627627765774:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' />
+            </column-instance>
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran_tertinggi,negara)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action6_5F5240C646EE4AE4BCEBB5D8C919C2F4]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Calculation_1625236552333881355]' />
+              <groupfilter function='level-members' level='[negara]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='level-members' level='[negara]' user:ui-action-filter='[Action9_A540DC0AFD404E6BA9351E4E1E7CF497]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]'>
+            <groupfilter function='member' level='[quartil_2024]' member='&quot;2024Q1&quot;' user:ui-action-filter='[Action7_19A5EB3FE7A84BD6B342421C60045107]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' included-values='in-range' />
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran_tertinggi,negara)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi (copy)_1022598627351842817:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-color' scope='cols' value='#d3b348' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='display' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi (copy)_1022598627351842817:qk]' scope='rows' value='false' />
+            <format attr='auto-subtitle' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:qk]' scope='cols' value='true' />
+            <format attr='title' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:qk]' scope='cols' value='' />
+            <format attr='title' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' scope='rows' value='' />
+            <format attr='display' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' scope='rows' value='false' />
+            <format attr='display' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:qk]' scope='cols' value='false' />
+            <encoding attr='space' class='0' domain-expand='false' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' field-type='quantitative' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='C1057%' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='color' data-class='subtotal' scope='cols' value='#59a14f' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#faf5f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:metode_pembayaran:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='298' />
+                <format attr='maxheight' value='298' />
+                <format attr='minwidth' value='422' />
+                <format attr='maxwidth' value='422' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:metode_pembayaran:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-transparency' value='60' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi (copy)_1022598627351842817:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:metode_pembayaran:nk]' />
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[usr:Calculation_1022598627627765774:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk] + [federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi (copy)_1022598627351842817:qk])</rows>
+        <cols>[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:qk]</cols>
+      </table>
+      <simple-id uuid='{78E612D7-5045-4BE2-8B22-6E66F2D62A6F}' />
+    </worksheet>
+    <worksheet name='nilai_text'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column-instance column='[__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' pivot='key' type='quantitative' />
+            <column caption='dataset_animal_0.csv' datatype='table' name='[__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]' role='measure' type='quantitative' />
+            <column-instance column='[nama (copy)_1625236552323006464]' derivation='CountD' name='[ctd:nama (copy)_1625236552323006464:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[jenis_kelamin]' role='dimension' type='nominal' />
+            <column datatype='string' name='[kelompok usia]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Dewasa Awal&quot;' value='Umur (18-30)' />
+                <alias key='&quot;Dewasa Madya&quot;' value='Umur (31-50)' />
+                <alias key='&quot;lansia&quot;' value='Umur (62-100)' />
+                <alias key='&quot;lansia Awal&quot;' value='Umur (50-61)' />
+              </aliases>
+            </column>
+            <column datatype='string' name='[metode_pembayaran]' role='dimension' type='nominal' />
+            <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+            <column aggregation='CountD' caption='jumlah_orang_uniq' datatype='string' default-role='measure' default-type='quantitative' name='[nama (copy)_1625236552323006464]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[nama]' />
+            </column>
+            <column datatype='string' name='[nama]' role='dimension' type='nominal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column datatype='string' name='[quartil_2024]' role='dimension' type='nominal' />
+            <column-instance column='[uang_donasi]' derivation='Sum' name='[sum:uang_donasi:qk]' pivot='key' type='quantitative' />
+            <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[uang_donasi]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]&quot;</bucket>
+              <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]&quot;</bucket>
+              <bucket>&quot;[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (jenis_kelamin)]'>
+            <groupfilter function='level-members' level='[jenis_kelamin]' user:ui-action-filter='[Action6_62303A6BE47C4B2AAEEF1AF8374DE2B5]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (kelompok usia)]'>
+            <groupfilter function='level-members' level='[kelompok usia]' user:ui-action-filter='[Action2_807CCAD1604F45CDA6A3DE27F698FBC4]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action8_24B7A30114984B07833732D0AFB99B19]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[metode_pembayaran]' />
+              <groupfilter function='level-members' level='[mn:tanggal_donasi:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='member' level='[negara]' member='&quot;USA&quot;' user:ui-action-filter='[Action6_D9EE01918ADA49D484B4FD2C7BF4E629]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]'>
+            <groupfilter function='level-members' level='[quartil_2024]' user:ui-action-filter='[Action7_19A5EB3FE7A84BD6B342421C60045107]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (kelompok usia)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (jenis_kelamin)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' value='154' />
+            <format attr='font-size' data-class='subtotal' scope='cols' value='9' />
+            <format attr='text-format' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' value='*&quot;Rp&quot;#,##0,, &quot;Juta&quot;;-&quot;Rp&quot;#,##0,, &quot;Juta&quot;' />
+            <format attr='height' value='26' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-family' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' value='Segoe UI' />
+            <format attr='color' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' value='#1b1b1b' />
+            <format attr='font-size' scope='cols' value='9' />
+            <format attr='font-size' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' value='12' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#59a14f' />
+            <format attr='font-family' value='Segoe UI' />
+            <format attr='font-size' value='12' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{E11DB942-1757-4EEC-AE60-91648D77DC1F}' />
+    </worksheet>
+    <worksheet name='peta_metode'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontname='Segoe UI' fontsize='10'>Metode Transaksi Paling Banyak Digunakan Pernegara</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column caption='jumlah_donor_per_metode' datatype='integer' name='[Calculation_1625236552333262857]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{ FIXED [negara], [metode_pembayaran] : COUNT([nama]) }' />
+            </column>
+            <column caption='jumlah_donor_tertinggi' datatype='integer' name='[Calculation_1625236552333451274]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{ FIXED [negara] : MAX([Calculation_1625236552333262857]) }' />
+            </column>
+            <column caption='metode_pembayaran_tertinggi' datatype='string' name='[Calculation_1625236552333881355]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1625236552333262857] = [Calculation_1625236552333451274]&#13;&#10;THEN [metode_pembayaran]&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[metode_pembayaran]' role='dimension' type='nominal' />
+            <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+            <column datatype='string' name='[nama]' role='dimension' type='nominal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[Calculation_1625236552333881355]' derivation='None' name='[none:Calculation_1625236552333881355:nk]' pivot='key' type='nominal' />
+            <column-instance column='[negara]' derivation='None' name='[none:negara:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[quartil_2024]' role='dimension' type='nominal' />
+            <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action8_24B7A30114984B07833732D0AFB99B19]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[metode_pembayaran]' />
+              <groupfilter function='level-members' level='[mn:tanggal_donasi:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='level-members' level='[negara]' user:ui-action-filter='[Action9_A540DC0AFD404E6BA9351E4E1E7CF497]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]'>
+            <groupfilter function='member' level='[quartil_2024]' member='&quot;2024Q1&quot;' user:ui-action-filter='[Action7_19A5EB3FE7A84BD6B342421C60045107]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:Calculation_1625236552333881355:nk]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Calculation_1625236552333881355:nk]' />
+              <groupfilter function='member' level='[none:Calculation_1625236552333881355:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:Calculation_1625236552333881355:nk]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (quartil_2024)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Longitude (generated)]' field-type='quantitative' max='72323197.964478746' min='14122687.561594304' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Latitude (generated)]' field-type='quantitative' max='19537533.343985282' min='-10846047.924066126' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#ddebf0' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:Calculation_1625236552333881355:nk]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]' />
+              <geometry column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Geometry (generated)]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-transparency' value='255' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Latitude (generated)]</rows>
+        <cols>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{77606AFD-6C22-404F-9D87-56E6964D23B0}' />
+    </worksheet>
+    <worksheet name='pie chart umur'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Segoe UI' fontsize='10'>Persentase Donatur Berdasarkan Kelompok Usia</run>
+            <run fontalignment='1'>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column-instance column='[nama (copy)_1625236552323006464]' derivation='CountD' name='[cum:ctd:nama (copy)_1625236552323006464:qk]' pivot='key' type='quantitative'>
+              <table-calc aggregation='Sum' ordering-type='Rows' type='CumTotal' />
+            </column-instance>
+            <column datatype='string' name='[jenis_kelamin]' role='dimension' type='nominal' />
+            <column datatype='string' name='[kelompok usia]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Dewasa Awal&quot;' value='Umur (18-30)' />
+                <alias key='&quot;Dewasa Madya&quot;' value='Umur (31-50)' />
+                <alias key='&quot;lansia&quot;' value='Umur (62-100)' />
+                <alias key='&quot;lansia Awal&quot;' value='Umur (50-61)' />
+              </aliases>
+            </column>
+            <column aggregation='CountD' caption='jumlah_orang_uniq' datatype='string' default-role='measure' default-type='quantitative' name='[nama (copy)_1625236552323006464]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[nama]' />
+            </column>
+            <column datatype='string' name='[nama]' role='dimension' type='nominal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[kelompok usia]' derivation='None' name='[none:kelompok usia:nk]' pivot='key' type='nominal' />
+            <column-instance column='[nama (copy)_1625236552323006464]' derivation='CountD' name='[pcto:ctd:nama (copy)_1625236552323006464:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (jenis_kelamin)]'>
+            <groupfilter function='level-members' level='[jenis_kelamin]' user:ui-action-filter='[Action6_62303A6BE47C4B2AAEEF1AF8374DE2B5]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='member' level='[negara]' member='&quot;USA&quot;' user:ui-action-filter='[Action1_76E0EB1435DA4776BFFA4171EFB0EE26]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (jenis_kelamin)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='line-pattern-only' value='solid' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='border-color' value='#72b966' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+            <format attr='background-color' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[cum:ctd:nama (copy)_1625236552323006464:qk]' value='#ffffff' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#fefaf1' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-pattern-only' value='dashed' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#ff9d9a' />
+            <format attr='stroke-color' scope='cols' value='#d37295' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='header-div'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='background-color' value='#dfedeb' />
+          </style-rule>
+          <_.fcp.IndividualControlFormatting.true...style-rule element='legend'>
+            <_.fcp.IndividualControlFormatting.true...format attr='font-size' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' id='legend-color' value='8' />
+          </_.fcp.IndividualControlFormatting.true...style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' />
+              <size column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[cum:ctd:nama (copy)_1625236552323006464:qk]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[pcto:ctd:nama (copy)_1625236552323006464:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C452AC28-35A2-4314-998D-0EA6537C0BBC}' />
+    </worksheet>
+    <worksheet name='pie jenis kelamin'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Segoe UI' fontsize='10'>Donatur Berdasarkan Gender</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column-instance column='[nama (copy)_1625236552323006464]' derivation='CountD' name='[ctd:nama (copy)_1625236552323006464:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[jenis_kelamin]' role='dimension' type='nominal' />
+            <column datatype='string' name='[kelompok usia]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Dewasa Awal&quot;' value='Umur (18-30)' />
+                <alias key='&quot;Dewasa Madya&quot;' value='Umur (31-50)' />
+                <alias key='&quot;lansia&quot;' value='Umur (62-100)' />
+                <alias key='&quot;lansia Awal&quot;' value='Umur (50-61)' />
+              </aliases>
+            </column>
+            <column aggregation='CountD' caption='jumlah_orang_uniq' datatype='string' default-role='measure' default-type='quantitative' name='[nama (copy)_1625236552323006464]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[nama]' />
+            </column>
+            <column datatype='string' name='[nama]' role='dimension' type='nominal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[jenis_kelamin]' derivation='None' name='[none:jenis_kelamin:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (kelompok usia)]'>
+            <groupfilter function='level-members' level='[kelompok usia]' user:ui-action-filter='[Action2_807CCAD1604F45CDA6A3DE27F698FBC4]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='member' level='[negara]' member='&quot;USA&quot;' user:ui-action-filter='[Action1_76E0EB1435DA4776BFFA4171EFB0EE26]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]' direction='ASC' using='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' />
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (kelompok usia)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='background-color' value='#ffaa7f' />
+          </style-rule>
+          <style-rule element='legend'>
+            <_.fcp.IndividualControlFormatting.true...format attr='font-size' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]' id='legend-color' value='8' />
+            <format attr='background-color' value='#dfedeb' />
+          </style-rule>
+          <style-rule element='legend-title'>
+            <_.fcp.IndividualControlFormatting.true...format attr='text-align' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]' id='legend-color' value='left' />
+            <format attr='text-align' value='right' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]' />
+              <size column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' />
+              <lod column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.087458610534668' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+        <mark-labels>
+          <mark-label id='0' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]</field>
+                  <field>[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>2364</value>
+                <value>&quot;Pria&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{4F13F907-1711-4677-A7EE-7F0C16C870FF}' />
+    </worksheet>
+    <worksheet name='quartal'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#555555' fontname='Segoe UI' fontsize='10'>Jumlah Donasi per Quartile</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column caption='jumlah_donor_per_metode' datatype='integer' name='[Calculation_1625236552333262857]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{ FIXED [negara], [metode_pembayaran] : COUNT([nama]) }' />
+            </column>
+            <column caption='jumlah_donor_tertinggi' datatype='integer' name='[Calculation_1625236552333451274]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{ FIXED [negara] : MAX([Calculation_1625236552333262857]) }' />
+            </column>
+            <column caption='metode_pembayaran_tertinggi' datatype='string' name='[Calculation_1625236552333881355]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1625236552333262857] = [Calculation_1625236552333451274]&#13;&#10;THEN [metode_pembayaran]&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[metode_pembayaran]' role='dimension' type='nominal' />
+            <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+            <column datatype='string' name='[nama]' role='dimension' type='nominal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[quartil_2024]' derivation='None' name='[none:quartil_2024:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[quartil_2024]' role='dimension' type='nominal' />
+            <column-instance column='[uang_donasi]' derivation='Sum' name='[sum:uang_donasi:qk]' pivot='key' type='quantitative' />
+            <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[uang_donasi]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action8_24B7A30114984B07833732D0AFB99B19]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[metode_pembayaran]' />
+              <groupfilter function='level-members' level='[mn:tanggal_donasi:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran_tertinggi,negara)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action6_5F5240C646EE4AE4BCEBB5D8C919C2F4]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Calculation_1625236552333881355]' />
+              <groupfilter function='level-members' level='[negara]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='level-members' level='[negara]' user:ui-action-filter='[Action9_A540DC0AFD404E6BA9351E4E1E7CF497]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran_tertinggi,negara)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (metode_pembayaran,MONTH(tanggal_donasi))]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:quartil_2024:nk]' value='38' />
+            <format attr='font-size' data-class='subtotal' value='8' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:quartil_2024:nk]' value='#1b1b1b' />
+            <format attr='font-family' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:quartil_2024:nk]' value='Segoe UI' />
+            <format attr='font-size' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:quartil_2024:nk]' value='8' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:quartil_2024:nk]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='659' />
+                <format attr='maxwidth' value='659' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:quartil_2024:nk]</rows>
+        <cols>[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]</cols>
+      </table>
+      <simple-id uuid='{1FB6946C-D7D5-4A9C-8057-588860D90896}' />
+    </worksheet>
+    <worksheet name='strtegi rujukan'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Segoe UI' fontsize='11'>Strategi Saluran Rujukan untuk Setiap Kelompok Usia</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column-instance column='[nama (copy)_1625236552323006464]' derivation='CountD' name='[ctd:nama (copy)_1625236552323006464:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[jenis_kelamin]' role='dimension' type='nominal' />
+            <column datatype='string' name='[kelompok usia]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Dewasa Awal&quot;' value='Umur (18-30)' />
+                <alias key='&quot;Dewasa Madya&quot;' value='Umur (31-50)' />
+                <alias key='&quot;lansia&quot;' value='Umur (62-100)' />
+                <alias key='&quot;lansia Awal&quot;' value='Umur (50-61)' />
+              </aliases>
+            </column>
+            <column aggregation='CountD' caption='jumlah_orang_uniq' datatype='string' default-role='measure' default-type='quantitative' name='[nama (copy)_1625236552323006464]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[nama]' />
+            </column>
+            <column datatype='string' name='[nama]' role='dimension' type='nominal' />
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[kelompok usia]' derivation='None' name='[none:kelompok usia:nk]' pivot='key' type='nominal' />
+            <column-instance column='[saluran_rujukan]' derivation='None' name='[none:saluran_rujukan:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[saluran_rujukan]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (jenis_kelamin)]'>
+            <groupfilter function='level-members' level='[jenis_kelamin]' user:ui-action-filter='[Action6_62303A6BE47C4B2AAEEF1AF8374DE2B5]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (kelompok usia)]'>
+            <groupfilter function='level-members' level='[kelompok usia]' user:ui-action-filter='[Action2_807CCAD1604F45CDA6A3DE27F698FBC4]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='member' level='[negara]' member='&quot;USA&quot;' user:ui-action-filter='[Action1_76E0EB1435DA4776BFFA4171EFB0EE26]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' included-values='all' />
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]'>
+            <groupfilter function='level-members' level='[none:kelompok usia:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <natural-sort column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' direction='ASC' />
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (kelompok usia)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (jenis_kelamin)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' scope='cols' value='' />
+            <format attr='display' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' scope='cols' value='true' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' value='148' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' value='false' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk] / [federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk])</rows>
+        <cols>[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]</cols>
+      </table>
+      <simple-id uuid='{60CA4E9E-4B92-4676-A5C8-06AECBF53BF6}' />
+    </worksheet>
+    <worksheet name='total donasi perbulan'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontname='Segoe UI'>Jumlah Donasi per Bulan 2024</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column-instance column='[tanggal_donasi]' derivation='Month' name='[mn:tanggal_donasi:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[uang_donasi]' derivation='Sum' name='[sum:uang_donasi:qk]' pivot='key' type='quantitative' />
+            <column datatype='date' datatype-customized='true' name='[tanggal_donasi]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[uang_donasi]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='font-size' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:ok]' value='9' />
+            <format attr='color' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:ok]' value='#1b1b1b' />
+            <format attr='text-orientation' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:ok]' value='0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:ok]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#f9a655' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18b5cg61radk3q1dbgw941qhmt7n].[sum:uang_donasi:qk]</rows>
+        <cols>[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:ok]</cols>
+      </table>
+      <simple-id uuid='{8B9C4A80-5F9B-4AC7-AA16-8E8673DCE495}' />
+    </worksheet>
+    <worksheet name='umur_kelompok'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#59a14f' fontname='Segoe UI' fontsize='12'>Metode Pembayaran Digital Paling Populer untuk Setiap Generas</run>
+            <run fontalignment='1' fontcolor='#59a14f' fontname='Segoe UI'>i</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset_animal_0' name='federated.18b5cg61radk3q1dbgw941qhmt7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18b5cg61radk3q1dbgw941qhmt7n'>
+            <column-instance column='[__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' pivot='key' type='quantitative' />
+            <column caption='dataset_animal_0.csv' datatype='table' name='[__tableau_internal_object_id__].[dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB]' role='measure' type='quantitative' />
+            <column datatype='string' name='[jenis_kelamin]' role='dimension' type='nominal' />
+            <column datatype='string' name='[kelompok usia]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Dewasa Awal&quot;' value='Umur (18-30)' />
+                <alias key='&quot;Dewasa Madya&quot;' value='Umur (31-50)' />
+                <alias key='&quot;lansia&quot;' value='Umur (62-100)' />
+                <alias key='&quot;lansia Awal&quot;' value='Umur (50-61)' />
+              </aliases>
+            </column>
+            <column datatype='string' name='[negara]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[kelompok usia]' derivation='None' name='[none:kelompok usia:nk]' pivot='key' type='nominal' />
+            <column-instance column='[saluran_rujukan]' derivation='None' name='[none:saluran_rujukan:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[saluran_rujukan]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (jenis_kelamin)]'>
+            <groupfilter function='level-members' level='[jenis_kelamin]' user:ui-action-filter='[Action6_62303A6BE47C4B2AAEEF1AF8374DE2B5]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (kelompok usia)]'>
+            <groupfilter function='level-members' level='[kelompok usia]' user:ui-action-filter='[Action2_807CCAD1604F45CDA6A3DE27F698FBC4]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]'>
+            <groupfilter function='member' level='[negara]' member='&quot;USA&quot;' user:ui-action-filter='[Action1_76E0EB1435DA4776BFFA4171EFB0EE26]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' included-values='all' />
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]'>
+            <groupfilter function='level-members' level='[none:kelompok usia:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <natural-sort column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' direction='ASC' />
+          <filter class='categorical' column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]'>
+            <groupfilter function='level-members' level='[none:saluran_rujukan:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (kelompok usia)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (jenis_kelamin)]</column>
+            <column>[federated.18b5cg61radk3q1dbgw941qhmt7n].[Action (negara)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' scope='rows' value='true' />
+            <format attr='title' class='0' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='color' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height-header' value='10' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' value='false' />
+            <format attr='color' scope='cols' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='stroke-size' id='refline0' value='4' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' />
+              <text column='[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]</rows>
+        <cols>([federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk] / [federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk])</cols>
+      </table>
+      <simple-id uuid='{D60C40A6-C579-4A7A-B19A-CEE59E1A4ACC}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='800' maxwidth='1400' minheight='800' minwidth='1400' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='100000' id='131' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+            <zone h='100000' id='129' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+              <zone h='100000' id='127' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+                <zone h='100000' id='125' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+                  <zone h='100000' id='123' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+                    <zone h='100000' id='17' type-v2='layout-basic' w='100000' x='0' y='0'>
+                      <zone forceUpdate='true' h='9804' id='12' type-v2='text' w='100000' x='0' y='0'>
+                        <formatted-text>
+                          <run fontalignment='1' fontcolor='#3c4043' fontname='Segoe UI' fontsize='15'>Catatan donasi amal hewan tahun 2024</run>
+                          <run fontalignment='1'>Æ&#10;</run>
+                        </formatted-text>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='solid' />
+                          <format attr='border-width' value='1' />
+                          <format attr='margin' value='0' />
+                          <format attr='background-color' value='#e7f1f5' />
+                        </zone-style>
+                      </zone>
+                      <zone h='7446' id='37' name='nilai_text' show-title='false' w='50786' x='0' y='9804'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='4' />
+                        </zone-style>
+                      </zone>
+                      <zone h='29946' id='66' name='pie jenis kelamin' w='22786' x='77214' y='9804'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='0' />
+                        </zone-style>
+                      </zone>
+                      <zone h='6750' id='69' name='pie jenis kelamin' pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]' show-title='false' type-v2='color' w='22786' x='77214' y='39750'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='0' />
+                        </zone-style>
+                      </zone>
+                      <zone h='53500' id='73' name='umur_kelompok' w='49214' x='50786' y='46500'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='0' />
+                        </zone-style>
+                      </zone>
+                      <zone h='82750' id='80' name='strtegi rujukan' w='38571' x='0' y='17250'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='solid' />
+                          <format attr='border-width' value='1' />
+                          <format attr='margin' value='0' />
+                        </zone-style>
+                      </zone>
+                      <zone h='45375' id='85' name='strtegi rujukan' pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' type-v2='color' w='12215' x='38571' y='17250'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='0' />
+                          <format attr='padding' value='20' />
+                          <format attr='background-color' value='#f3faf9' />
+                        </zone-style>
+                      </zone>
+                      <zone h='37375' id='88' name='umur_kelompok' pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' type-v2='color' w='12215' x='38571' y='62625'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='0' />
+                          <format attr='padding' value='8' />
+                          <format attr='background-color' value='#eff3e3' />
+                        </zone-style>
+                      </zone>
+                      <zone h='36696' id='90' name='pie chart umur' w='26428' x='50786' y='9804'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='2' />
+                          <format attr='margin-top' value='0' />
+                          <format attr='margin-right' value='0' />
+                          <format attr='margin-bottom' value='0' />
+                          <format attr='margin-left' value='0' />
+                          <format attr='padding-right' value='0' />
+                          <format attr='padding-left' value='0' />
+                        </zone-style>
+                      </zone>
+                    </zone>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='0' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout name='Phone'>
+          <size maxheight='1500' minheight='1500' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='94' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98934' id='93' param='vert' type-v2='layout-flow' w='95734' x='2133' y='533'>
+                <zone forceUpdate='true' h='5701' id='12' type-v2='text' w='95734' x='2133' y='533'>
+                  <formatted-text>
+                    <run fontalignment='1' fontcolor='#3c4043' fontname='Segoe UI' fontsize='15'>Catatan donasi amal hewan tahun 2024</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='66' h='4933' id='37' is-fixed='true' name='nilai_text' show-title='false' w='95734' x='2133' y='6234'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='19200' id='90' is-fixed='true' name='pie chart umur' w='95734' x='2133' y='11167'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='248' h='17066' id='66' is-fixed='true' name='pie jenis kelamin' w='95734' x='2133' y='30367'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='4533' id='69' name='pie jenis kelamin' pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]' show-title='false' type-v2='color' w='95734' x='2133' y='47433'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='19200' id='80' is-fixed='true' name='strtegi rujukan' w='95734' x='2133' y='51966'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='3400' id='85' name='strtegi rujukan' pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' type-v2='color' w='95734' x='2133' y='71166'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='19200' id='73' is-fixed='true' name='umur_kelompok' w='95734' x='2133' y='74566'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5701' id='88' name='umur_kelompok' pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' type-v2='color' w='95734' x='2133' y='93766'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{21F40E3C-1EE2-41EE-9B2C-C197B68BCAB5}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 2'>
+      <style />
+      <size maxheight='800' maxwidth='1400' minheight='800' minwidth='1400' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='100000' id='33' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+            <zone h='100000' id='25' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+              <zone h='100000' id='21' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+                <zone h='100000' id='18' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+                  <zone h='100000' id='16' type-v2='layout-basic' w='100000' x='0' y='0'>
+                    <zone h='92375' id='11' param='horz' type-v2='layout-flow' w='100000' x='0' y='7625'>
+                      <zone h='92375' id='9' type-v2='layout-basic' w='100000' x='0' y='7625'>
+                        <zone h='62895' id='8' name='peta_metode' w='61214' x='0' y='7625'>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='0' />
+                          </zone-style>
+                        </zone>
+                        <zone h='29480' id='14' name='quartal' w='61214' x='0' y='70520'>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='4' />
+                          </zone-style>
+                        </zone>
+                        <zone h='27805' id='19' name='metode_pembayaran_grafik' show-title='false' w='38786' x='61214' y='7625'>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='0' />
+                            <format attr='background-color' value='#faf5f0' />
+                          </zone-style>
+                        </zone>
+                        <zone h='14705' id='12' name='peta_metode' pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:Calculation_1625236552333881355:nk]' show-title='false' type-v2='color' w='11572' x='61214' y='35430'>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='0' />
+                            <format attr='background-color' value='#e7f1f5' />
+                          </zone-style>
+                        </zone>
+                        <zone h='49865' id='23' name='donasa_pernegara' w='29500' x='61214' y='50135'>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='0' />
+                            <format attr='background-color' value='#f5ead7' />
+                          </zone-style>
+                        </zone>
+                        <zone h='49865' id='27' name='donasa_pernegara' pane-specification-id='2' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]' show-title='false' type-v2='color' w='9286' x='90714' y='50135'>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='0' />
+                            <format attr='background-color' value='#ddebf0' />
+                          </zone-style>
+                        </zone>
+                        <zone h='14705' id='31' name='Sheet 12' show-title='false' w='27214' x='72786' y='35430'>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='0' />
+                            <format attr='background-color' value='#e6ecf0' />
+                          </zone-style>
+                        </zone>
+                      </zone>
+                    </zone>
+                    <zone forceUpdate='true' h='7625' id='28' type-v2='text' w='100000' x='0' y='0'>
+                      <formatted-text>
+                        <run fontalignment='1' fontcolor='#000000' fontname='Segoe UI' fontsize='14'>Catatan Donasi Amal Hewan Internasional Tahun 2024</run>
+                      </formatted-text>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='none' />
+                        <format attr='border-width' value='0' />
+                        <format attr='margin' value='0' />
+                        <format attr='background-color' value='#e8edda' />
+                      </zone-style>
+                    </zone>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='0' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='1' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{4CFBE19A-78B9-4262-A1AB-E55F81E7676D}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='63'>
+    <window class='worksheet' name='pie jenis kelamin'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:jenis_kelamin:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{515CA0FB-680D-4FDB-B9F3-9DB7FD28AE1E}' />
+    </window>
+    <window class='worksheet' name='pie chart umur'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' type='color' />
+            <card mode='compact' param='[Parameters].[Parameter 2]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{C0C44332-F777-42DF-BFFB-8AAFF9C527C3}' />
+    </window>
+    <window class='worksheet' name='nilai_text'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{42D1C35A-4B43-4BCA-A21A-BC06789990CA}' />
+    </window>
+    <window class='worksheet' name='peta_metode'>
+      <cards>
+        <edge name='left'>
+          <strip size='248'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:Calculation_1625236552333881355:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <default-map-tool-selection tool='1' />
+      </viewpoint>
+      <simple-id uuid='{C21E1D57-22FF-4DAE-B3B1-CABBF9505BF1}' />
+    </window>
+    <window class='worksheet' name='Sheet 12'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1C9E51F1-F716-4CCD-A38E-97C20F350332}' />
+    </window>
+    <window class='worksheet' name='donasa_pernegara'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:negara:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B7AD4FA9-3D63-4A37-A54E-54B7BAAF2448}' />
+    </window>
+    <window class='worksheet' name='metode_pembayaran_grafik'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:metode_pembayaran:nk]' type='color' />
+            <card pane-specification-id='2' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:metode_pembayaran:nk]&#10;[federated.18b5cg61radk3q1dbgw941qhmt7n].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{3442CD03-39EB-4C52-87ED-44EA254D2DD0}' />
+    </window>
+    <window class='worksheet' name='strtegi rujukan'>
+      <cards>
+        <edge name='left'>
+          <strip size='165'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[ctd:nama (copy)_1625236552323006464:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+            <card param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' type='color' />
+            <card param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' type='highlighter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{2AF17955-B95E-486C-A566-70A6DABE9044}' />
+    </window>
+    <window class='worksheet' name='umur_kelompok'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[__tableau_internal_object_id__].[cnt:dataset_animal_0.csv_F7E8CD1201F1486FB80637A82CD92DEB:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+            <card param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' type='filter' />
+            <card param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:kelompok usia:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:saluran_rujukan:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7073CDD4-50AC-49B2-9E95-9E462D75E85E}' />
+    </window>
+    <window class='worksheet' name='donasi_max_min bulan'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3C5C8CF7-AFBA-4E69-BF3F-339DC977DD83}' />
+    </window>
+    <window class='worksheet' name='quartal'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[none:quartil_2024:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1ECB379B-2675-4F62-94E9-59AE80B416AA}' />
+    </window>
+    <window class='worksheet' name='total donasi perbulan'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.18b5cg61radk3q1dbgw941qhmt7n].[mn:tanggal_donasi:ok]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7B67B027-9BE2-41CD-8CF9-6A61C43B0D40}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='nilai_text'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='pie chart umur'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='pie jenis kelamin'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='strtegi rujukan'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='umur_kelompok'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{1EC44864-F898-448A-8C25-045717D40D5C}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 2'>
+      <viewpoints>
+        <viewpoint name='Sheet 12'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='donasa_pernegara'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='metode_pembayaran_grafik'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='peta_metode'>
+          <zoom type='entire-view' />
+          <default-map-tool-selection tool='1' />
+        </viewpoint>
+        <viewpoint name='quartal'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='14' />
+      <simple-id uuid='{44E111D5-77D3-4A0C-B006-4FDAE3F95C11}' />
+    </window>
+  </windows>
+</workbook>
